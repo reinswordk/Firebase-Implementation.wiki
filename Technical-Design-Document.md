@@ -122,23 +122,23 @@ Menyimpan jumlah gold, resource, dan level dari player.
 | Item        | Value | Note|
 | ------------- |:-------------:| -----:|
 | Host IP      | - | - |
-| Domain name      | -      | - |
-| Server Username | -      | - |
+| Domain name      | - | - |
+| Server Username | - | - |
 | Server Password | - | - |
 | DB Username| - | - |
 | DB Password | - | - |
 
-###5.3 Other
+### 5.3 Other
 | Item        | Value | Note |
 | ------------- |:-------------:| -----:|
 | Google Firebase Account      | muhamadhariyanto.2019@student.uny.ac.id, mentordga@gmail.com | Roles: Owner, Editor |
 | Project ID      | dilo-incrementalgamefirebase     | - |
 | Server Username | com.dilo.incrementalgame      | - |
 
-##6. Reusable Codes
+## 6. Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
 
-###6.1 Modul
+### 6.1 Modul
 **6.1.1 Description**
 : Modul ini digunakan untuk mengimplementasikan.Modul ini terdiri dari class bernama
 
