@@ -105,7 +105,7 @@ Menyimpan jumlah gold, resource, dan level dari player.
 ![Class Diagram](https://i.ibb.co/NVbV7ZB/class-diagram.png)
 
 ### 4.2 Activity Diagram
-![Activity Diagram](https://i.ibb.co/QN6G6xm/activity-diagram.png)
+![Activity Diagram](https://cdn.discordapp.com/attachments/879597420420431913/903540323823788082/unknown.png)
 
 ## 5. Administrative Data
 ### 5.1 Server
